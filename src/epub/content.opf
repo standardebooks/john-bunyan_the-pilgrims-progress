@@ -66,7 +66,7 @@
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/6048</dc:source>
 		<dc:source>https://archive.org/details/worksofjohnbunya03buny</dc:source>
-		<meta property="schema:wordCount">109753</meta>
+		<meta property="schema:wordCount">109707</meta>
 		<meta property="schema:educationalLevel">74.32</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Pilgrim%27s_Progress" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
